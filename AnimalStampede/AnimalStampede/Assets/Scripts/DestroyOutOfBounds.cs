@@ -13,6 +13,7 @@ public class DestroyOutOfBounds : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        // if an object goes past a player's veiw in the game destroy object
         if (transform.position.z > topBound)
         {
             Destroy(gameObject);
